@@ -33,3 +33,11 @@ section {
   background-color: #38bdf8;
   color: #0f172a;
 }
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: #0f172a;
+}

@@ -1,4 +1,5 @@
 import cvFile from "../assets/Hakimullah_Azizi_CV.pdf";
+import Education from "./Education";
 function About() {
   return (
     <section className="about" id="about">
