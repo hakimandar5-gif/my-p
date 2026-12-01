@@ -1,5 +1,5 @@
 import cvFile from "../assets/Hakimullah_Azizi_CV.pdf";
-import Education from "./Education";
+
 function About() {
   return (
     <section className="about" id="about">
@@ -11,7 +11,7 @@ function About() {
         <h4>Frontend Developer</h4>
 
         <p>
-          I I am a dedicated Frontend Developer and an aspiring Full Stack
+          I am a dedicated Frontend Developer and an aspiring Full Stack
           Developer with a strong interest in building modern, responsive, and
           user-friendly web applications. I work with HTML, CSS, JavaScript, and
           React to create clean and functional user interfaces. I am passionate
